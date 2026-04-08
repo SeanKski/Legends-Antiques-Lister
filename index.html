@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Legends Antique Lister</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+  :root {
+    --cream: #F5F0E8;
+    --dark-brown: #3A2111;
+    --gold: #C4973B;
+    --warm-brown: #6B4226;
+    --text: #2E2017;
+    --text-light: #6E5D4E;
+  }
+  body {
+    font-family: Source Sans 3, sans-serif;
+    background: var(--cream);
+    color: var(--text);
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+    padding: 4rem 2rem;
+  }
+  .container { max-width: 620px; margin: 0 auto; }
+  h1 {
+    font-family: Playfair Display, serif;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--dark-brown);
+    margin-bottom: 0.5rem;
+  }
+  .tagline {
+    font-size: 0.95rem;
+    color: var(--text-light);
+    margin-bottom: 2.5rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid rgba(107,66,38,0.12);
+  }
+  h2 {
+    font-family: Source Sans 3, sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--gold);
+    margin-top: 2.5rem;
+    margin-bottom: 0.75rem;
+  }
+  p { color: var(--text-light); font-size: 1rem; margin-bottom: 1rem; }
+  ul { color: var(--text-light); font-size: 1rem; margin-bottom: 1rem; padding-left: 1.25rem; }
+  li { margin-bottom: 0.4rem; }
+  a { color: var(--warm-brown); }
+  footer {
+    margin-top: 3rem;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(107,66,38,0.12);
+  }
+  footer p { font-size: 0.8rem; color: #999; }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>Legends Antique Lister</h1>
+  <p class="tagline">A personal tool for managing listings on a single vintage &amp; antique shop.</p>
+
+  <h2>Purpose</h2>
+  <p>This is a private, non-commercial tool built by a family member to help a single shop owner create and manage draft listings more efficiently. It is not available to the public and is not intended for distribution.</p>
+
+  <h2>What it does</h2>
+  <p>The tool provides a simplified interface for the shop owner to:</p>
+  <ul>
+    <li>Upload item photos from multiple angles</li>
+    <li>Compose item titles, descriptions, and pricing</li>
+    <li>Create draft listings on the connected shop via the Etsy Open API v3</li>
+  </ul>
+  <p>All listings are created as drafts and require manual review and publishing by the shop owner before going live.</p>
+
+  <h2>Scope &amp; access</h2>
+  <ul>
+    <li>Connected to a single shop under personal API access</li>
+    <li>Authenticated via OAuth 2.0</li>
+    <li>Used only by the shop owner and one developer (family member)</li>
+    <li>No user data is collected, shared, or stored externally</li>
+  </ul>
+
+  <h2>Contact</h2>
+  <p>For questions about this tool, contact the developer at <a href="https://github.com/SeanKski">github.com/SeanKski</a>.</p>
+
+  <footer>
+    <p>The term "Etsy" is a trademark of Etsy, Inc. This application uses the Etsy API but is not endorsed or certified by Etsy, Inc.</p>
+  </footer>
+</div>
+</body>
+</html>
